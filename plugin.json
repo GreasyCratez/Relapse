@@ -1,0 +1,28 @@
+{
+  "name": "Relapse",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.1",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Rlps",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Relapse",
+  "knobs": [
+    { "parameter": 5, "label": "Time" },
+    { "parameter": 6, "label": "Regen" },
+    { "parameter": 2, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 1, "label": "Tone" },
+    { "parameter": 7, "label": "Depth" },
+    { "parameter": 3, "label": "Rate" }
+  ],
+  "file32": "VST/relapse-arm32.so",
+  "file64": "VST/relapse-arm64.so",
+  "description": "Analog bucket-brigade delay in the style of the Tonal Recall pedal: 1, 2 or 4 chips (S / L / B), Tone, Mix, Rate, Depth, Time, Regen with runaway self-oscillation, tap divisions, ramping and expression on the pedal's 16 dip switches, two preset slots, and a circuit-bent BENT page.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
