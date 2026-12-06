@@ -96,6 +96,13 @@ Put this folder in the `plugins/` folder of Akai's
 `python tools/build_all.py` (needs Python with Pillow and numpy).
 Release steps: [docs/RELEASING.md](docs/RELEASING.md).
 
+## Contact
+
+Found a bug? Open an issue here with the plugin version, your MPC model and MPC OS version.
+Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). Announcements:
+[X @GreasyCratez](https://x.com/GreasyCratez) and [Instagram @greasy.wtf](https://instagram.com/greasy.wtf).
+All GreasyCratez plugins: [greasy.wtf/?Cratez](https://greasy.wtf/?Cratez).
+
 ## Licence
 
 MIT ([LICENSE](LICENSE)), Copyright (c) 2026 GreasyCratez. All DSP is original. Skin fonts: Barlow Semi Condensed
