@@ -111,7 +111,7 @@ and Sedgwick Ave, SIL Open Font License ([tools/fonts/OFL.txt](tools/fonts/OFL.t
 
 ## Changes
 
-- **0.1.2 (2026-12-06)** level-matched against bypass (trims only: Both Wash LEVEL -5.5 dB); not installed. Runaway and Bent: Scream Loop are self-oscillating, exempt.
+- **0.1.2 (2026-12-06)** Level-matched: switching it on no longer jumps in volume against the dry signal (Both Wash LEVEL -5.5 dB). Runaway and Bent: Scream Loop are self-oscillating, exempt.
 - **0.1.1** PEDAL page and Program Mode: Q-Links changed from rows to columns. Sound, parameters and programs do
   not change.
 - **0.1.0** First version.
