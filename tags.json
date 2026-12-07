@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "relapse",
+  "kind": "effect",
+  "style": "delay",
+  "family": "Delay",
+  "tags": ["delay", "analog", "echo", "chorus", "pedal-style"],
+  "clap": ["audio-effect", "delay", "chorus", "stereo"],
+  "vst3": "Fx|Delay|Modulation"
+}

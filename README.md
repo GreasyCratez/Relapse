@@ -85,6 +85,7 @@ From [tested.json](tested.json):
 | Version | Device | MPC OS | Date |
 |---|---|---|---|
 | 0.1.1 | MPC Key 61 | 3.10.1.12 | 2026-12-05 |
+| 0.1.2 | MPC Key 61 | 3.10.1.12 | 2026-12-06 |
 
 Version 0.1.1 is also checked on a computer: 39 DSP checks, the SDK validator (0 errors, 0 warnings) and the
 host simulator (20 of 20 checks pass).
