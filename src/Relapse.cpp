@@ -414,7 +414,7 @@ private:
         prog("Dark Repeats", { { kTime, 84 }, { kRegen, 74 }, { kTone, 28 }, { kMix, 56 }, { kDepth, 14 } });
         prog("Velvet Chorus", { { kChips, 0 }, { kTime, 4 }, { kRegen, 0 }, { kMix, 127 }, { kRate, 52 }, { kDepth, 92 }, { kWave, 1 }, { kTone, 127 } });
         prog("Seasick Vibrato", { { kChips, 0 }, { kTime, 10 }, { kRegen, 0 }, { kMix, 127 }, { kRate, 86 }, { kDepth, 127 }, { kWave, 0 }, { kTone, 120 } });
-        prog("Both Wash", { { kChips, 2 }, { kTime, 92 }, { kRegen, 84 }, { kTone, 46 }, { kMix, 60 }, { kDepth, 40 }, { kRate, 30 } });
+        prog("Both Wash", { { kChips, 2 }, { kTime, 92 }, { kRegen, 84 }, { kTone, 46 }, { kMix, 60 }, { kDepth, 40 }, { kRate, 30 }, { kLevel, -5.5f } });
         prog("Runaway", { { kTime, 70 }, { kRegen, 120 }, { kTone, 62 }, { kMix, 64 }, { kDepth, 30 } });
         prog("Swell In", { { kTime, 90 }, { kRegen, 60 }, { kMix, 70 }, { kDipMix, 1 }, { kDipSweep, 0 }, { kRamp, 70 } });
         prog("Bounce Time", { { kTime, 60 }, { kRegen, 70 }, { kMix, 60 }, { kDipTime, 1 }, { kDipBounce, 1 }, { kDipSweep, 1 }, { kRamp, 58 } });
