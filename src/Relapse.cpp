@@ -14,6 +14,7 @@
 // audio thread. The MPC gives effects no MIDI, so the pedal's MIDI is not modelled; the knob values are its CCs.
 
 #include "mpc_plugin.h"
+#include "gc_preset_report.h"   // the MPC's knobs follow a preset pick
 #include "relapse_engine.h"
 #include "relapse_params.h"
 
@@ -313,7 +314,7 @@ private:
         i.name = "Relapse";
         i.vendor = "GreasyCratez";
         i.uniqueId = MPC_FOURCC('R', 'l', 'p', 's');   // == "uid" in plugin.json
-        i.version = 1000;
+        i.version = 1030;
         i.isInstrument = false;
         i.numInputs = 2;
         i.numOutputs = 2;
@@ -443,4 +444,4 @@ private:
     std::atomic<int> stage_{ kStageIdle };
 };
 
-MPC_PLUGIN_ENTRY(Relapse)
+GC_PLUGIN_ENTRY(Relapse)
