@@ -144,11 +144,6 @@ public:
             y = rc2_.run(rc1_.run(y));
             y = comp_.expand(y);
             y = dc_.run(y);
-            if (s_.bend && whine_ > 0.0f)
-            {
-                const float ph = line_.clockPhase();
-                y += whine_ * (4.0f * std::fabs(ph - 0.5f) - 1.0f);
-            }
             const float w = tone_.run(y) * gTone_.z;
             float fb = sat(w);
             if (s_.bend && scream_ > 0.0f)
@@ -158,7 +153,14 @@ public:
             }
             fb_ = fb * gRegen_.z;
             if (s_.bend) envIn_.run(std::fabs(x));
-            const float wet = w * gWet_.z;
+            float wet = w * gWet_.z;
+            if (s_.bend && whine_ > 0.0f)
+            {
+                // clock whine: the clock's triangle leaks into the wet output after the compander and tone filter
+                // (before 0.1.4 it went in ahead of them and was buried at about -73 dBFS)
+                const float ph = line_.clockPhase();
+                wet += whine_ * gWet_.z * (4.0f * std::fabs(ph - 0.5f) - 1.0f);
+            }
             outL[i] = (l * gDry_.z + wet) * gLevel_.z;
             outR[i] = (r * gDry_.z + wet) * gLevel_.z;
         }
@@ -247,7 +249,7 @@ private:
             comp_.setExpanderTime(0.010f * (1.0f + 40.0f * pp * pp), fs_);
             comp_.mismatch = 1.0f + 0.7f * pp;
             const float wh = std::clamp(s_.bWhine, 0.0f, 127.0f) / 127.0f;
-            whine_ = 0.03f * wh * wh;
+            whine_ = 0.04f * wh * wh;
             scream_ = std::clamp(s_.bScream, 0.0f, 127.0f) / 127.0f;
         }
         else if (bentState_)

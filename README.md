@@ -114,6 +114,7 @@ and Sedgwick Ave, SIL Open Font License ([tools/fonts/OFL.txt](tools/fonts/OFL.t
 
 ## Changes
 
+- **0.1.4 (2026-12-16)** BENT Whine is now clearly audible at full: the clock whine is added to the wet output after the compander and tone filter instead of before them (it was about -73 dBFS). Off and Bend Off paths unchanged. Tested on the MPC Key 61 (MPC OS 3.11.0.12) on 2026-12-17.
 - **0.1.3 (2026-12-12)** picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 - **0.1.2 (2026-12-06)** Level-matched: switching it on no longer jumps in volume against the dry signal (Both Wash LEVEL -5.5 dB). Runaway and Bent: Scream Loop are self-oscillating, exempt.
 - **0.1.1** PEDAL page and Program Mode: Q-Links changed from rows to columns. Sound, parameters and programs do
